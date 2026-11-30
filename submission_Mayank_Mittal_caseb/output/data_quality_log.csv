@@ -1,0 +1,13 @@
+﻿issue,rows_or_amount_affected,decision,reason_or_assumption,usd_amount_affected
+ar_invoices: exact duplicate rows,20,Reject duplicate copies,Exact full-row duplicates would double-count billing.,
+cash_receipts: exact duplicate rows,12,Reject duplicate copies,Exact full-row duplicates would double-count cash.,
+fx_rates: duplicate EUR rate for 2026-03,2,Keep and average,No source record identifies the correct value; arithmetic mean is a transparent estimate.,
+fx_rates: missing BRL rate for 2026-05,1,Estimate and flag,Interpolate the monthly average using April and June BRL rates.,
+fx_rates: reversed INR rate for 2026-04,1,Fix and flag,The source value is local currency per USD; reciprocal converts local currency to USD.,
+ar_invoices: missing due_date,40 raw rows; 40 distinct rows,Impute and flag,37 due dates derived from NT terms; 3 from each customer's modal historical due interval.,
+customer_master: missing payment_terms,8,Flag; infer only where needed,Three missing due dates required customer-history inference; other missing terms do not change existing due dates.,
+ar_invoices: customer_id missing from customer_master,6,Keep; flag as unknown country,Amounts remain in company totals and aging so totals reconcile; geography is unavailable.,58767.01
+cash_receipts: applied_invoice_no not found,6,Flag; do not apply,No exact invoice match exists; report separately until the reference is corrected.,166884.73
+cash_receipts: linked invoice belongs to a different customer_id,30,Apply by exact invoice number; flag,The explicit invoice reference is unique and the company/currency agree; verify payer master data separately.,1371199.01
+cash_receipts: lower-case currency codes,30,Normalize to upper case,"Currency case is a formatting inconsistency, not a different currency.",
+customer_master: zero/negative credit limits,3,Flag; exclude from KPI math,Credit limits are not part of the required DSO or aging formulas; validate before account-level hold decisions.,

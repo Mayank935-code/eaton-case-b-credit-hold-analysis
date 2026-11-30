@@ -1,0 +1,6 @@
+﻿source_table,rows_in,rows_loaded,rows_rejected,check
+ar_invoices,3450,3430,20,PASS
+cash_receipts,2700,2688,12,PASS
+customer_master,134,134,0,PASS
+company_codes,10,10,0,PASS
+fx_rates,72,72,0,PASS

@@ -1,0 +1,360 @@
+{
+  "as_of": "2026-06-30",
+  "dso": [
+    {
+      "month": "Jan-26",
+      "month_key": "2026-01",
+      "open_ar_usd": "24981994.07",
+      "trailing_3m_sales_usd": "33102419.13",
+      "calendar_days": 92,
+      "dso_days": "69.43"
+    },
+    {
+      "month": "Feb-26",
+      "month_key": "2026-02",
+      "open_ar_usd": "24190707.01",
+      "trailing_3m_sales_usd": "33304101.32",
+      "calendar_days": 90,
+      "dso_days": "65.37"
+    },
+    {
+      "month": "Mar-26",
+      "month_key": "2026-03",
+      "open_ar_usd": "24818184.67",
+      "trailing_3m_sales_usd": "33544996.61",
+      "calendar_days": 90,
+      "dso_days": "66.59"
+    },
+    {
+      "month": "Apr-26",
+      "month_key": "2026-04",
+      "open_ar_usd": "25179256.30",
+      "trailing_3m_sales_usd": "31711973.67",
+      "calendar_days": 89,
+      "dso_days": "70.67"
+    },
+    {
+      "month": "May-26",
+      "month_key": "2026-05",
+      "open_ar_usd": "23698582.20",
+      "trailing_3m_sales_usd": "31931963.59",
+      "calendar_days": 92,
+      "dso_days": "68.28"
+    },
+    {
+      "month": "Jun-26",
+      "month_key": "2026-06",
+      "open_ar_usd": "24969013.07",
+      "trailing_3m_sales_usd": "31282477.41",
+      "calendar_days": 91,
+      "dso_days": "72.63"
+    }
+  ],
+  "aging": [
+    {
+      "country": "BR",
+      "current_usd": "2931443.72",
+      "1_30_usd": "808215.22",
+      "31_60_usd": "12827.80",
+      "61_90_usd": "74853.35",
+      "90+_usd": "156274.06",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "1052170.44",
+      "total_unpaid_usd": "3983614.16",
+      "pct_past_due": "0.26"
+    },
+    {
+      "country": "CA",
+      "current_usd": "2967163.30",
+      "1_30_usd": "317329.68",
+      "31_60_usd": "-1076.32",
+      "61_90_usd": "80012.75",
+      "90+_usd": "44221.36",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "440487.46",
+      "total_unpaid_usd": "3407650.77",
+      "pct_past_due": "0.13"
+    },
+    {
+      "country": "CN",
+      "current_usd": "1174796.16",
+      "1_30_usd": "135685.08",
+      "31_60_usd": "39641.31",
+      "61_90_usd": "4716.06",
+      "90+_usd": "164750.57",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "344793.02",
+      "total_unpaid_usd": "1519589.18",
+      "pct_past_due": "0.23"
+    },
+    {
+      "country": "DE",
+      "current_usd": "1469877.03",
+      "1_30_usd": "559321.87",
+      "31_60_usd": "23106.06",
+      "61_90_usd": "8364.04",
+      "90+_usd": "18544.56",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "609336.53",
+      "total_unpaid_usd": "2079213.56",
+      "pct_past_due": "0.29"
+    },
+    {
+      "country": "GB",
+      "current_usd": "1432408.13",
+      "1_30_usd": "440810.14",
+      "31_60_usd": "147810.41",
+      "61_90_usd": "51482.94",
+      "90+_usd": "285601.70",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "925705.19",
+      "total_unpaid_usd": "2358113.31",
+      "pct_past_due": "0.39"
+    },
+    {
+      "country": "IE",
+      "current_usd": "831666.05",
+      "1_30_usd": "213917.67",
+      "31_60_usd": "107149.51",
+      "61_90_usd": "-3206.83",
+      "90+_usd": "54020.91",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "371881.26",
+      "total_unpaid_usd": "1203547.31",
+      "pct_past_due": "0.31"
+    },
+    {
+      "country": "IN",
+      "current_usd": "2026922.77",
+      "1_30_usd": "324977.58",
+      "31_60_usd": "14688.63",
+      "61_90_usd": "0.00",
+      "90+_usd": "10875.74",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "350541.95",
+      "total_unpaid_usd": "2377464.71",
+      "pct_past_due": "0.15"
+    },
+    {
+      "country": "MX",
+      "current_usd": "3502192.95",
+      "1_30_usd": "305860.13",
+      "31_60_usd": "112041.64",
+      "61_90_usd": "108786.49",
+      "90+_usd": "183831.91",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "710520.17",
+      "total_unpaid_usd": "4212713.12",
+      "pct_past_due": "0.17"
+    },
+    {
+      "country": "US",
+      "current_usd": "3197155.60",
+      "1_30_usd": "353759.17",
+      "31_60_usd": "-235.37",
+      "61_90_usd": "151163.33",
+      "90+_usd": "104017.97",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "608705.10",
+      "total_unpaid_usd": "3805860.70",
+      "pct_past_due": "0.16"
+    },
+    {
+      "country": "Unknown / unmatched customer",
+      "current_usd": "25902.39",
+      "1_30_usd": "-4656.13",
+      "31_60_usd": "0.00",
+      "61_90_usd": "0.00",
+      "90+_usd": "0.00",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "-4656.13",
+      "total_unpaid_usd": "21246.25",
+      "pct_past_due": "-0.22"
+    },
+    {
+      "country": "Total",
+      "current_usd": "19559528.09",
+      "1_30_usd": "3455220.40",
+      "31_60_usd": "455953.67",
+      "61_90_usd": "476172.12",
+      "90+_usd": "1022138.78",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "5409484.97",
+      "total_unpaid_usd": "24969013.07",
+      "pct_past_due": "0.22"
+    }
+  ],
+  "quality": [
+    {
+      "issue": "ar_invoices: exact duplicate rows",
+      "rows_or_amount_affected": 20,
+      "decision": "Reject duplicate copies",
+      "reason_or_assumption": "Exact full-row duplicates would double-count billing.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "cash_receipts: exact duplicate rows",
+      "rows_or_amount_affected": 12,
+      "decision": "Reject duplicate copies",
+      "reason_or_assumption": "Exact full-row duplicates would double-count cash.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "fx_rates: duplicate EUR rate for 2026-03",
+      "rows_or_amount_affected": 2,
+      "decision": "Keep and average",
+      "reason_or_assumption": "No source record identifies the correct value; arithmetic mean is a transparent estimate.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "fx_rates: missing BRL rate for 2026-05",
+      "rows_or_amount_affected": 1,
+      "decision": "Estimate and flag",
+      "reason_or_assumption": "Interpolate the monthly average using April and June BRL rates.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "fx_rates: reversed INR rate for 2026-04",
+      "rows_or_amount_affected": 1,
+      "decision": "Fix and flag",
+      "reason_or_assumption": "The source value is local currency per USD; reciprocal converts local currency to USD.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "ar_invoices: missing due_date",
+      "rows_or_amount_affected": "40 raw rows; 40 distinct rows",
+      "decision": "Impute and flag",
+      "reason_or_assumption": "37 due dates derived from NT terms; 3 from each customer's modal historical due interval.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "customer_master: missing payment_terms",
+      "rows_or_amount_affected": 8,
+      "decision": "Flag; infer only where needed",
+      "reason_or_assumption": "Three missing due dates required customer-history inference; other missing terms do not change existing due dates.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "ar_invoices: customer_id missing from customer_master",
+      "rows_or_amount_affected": 6,
+      "decision": "Keep; flag as unknown country",
+      "reason_or_assumption": "Amounts remain in company totals and aging so totals reconcile; geography is unavailable.",
+      "usd_amount_affected": "58767.01"
+    },
+    {
+      "issue": "cash_receipts: applied_invoice_no not found",
+      "rows_or_amount_affected": 6,
+      "decision": "Flag; do not apply",
+      "reason_or_assumption": "No exact invoice match exists; report separately until the reference is corrected.",
+      "usd_amount_affected": "166884.73"
+    },
+    {
+      "issue": "cash_receipts: linked invoice belongs to a different customer_id",
+      "rows_or_amount_affected": 30,
+      "decision": "Apply by exact invoice number; flag",
+      "reason_or_assumption": "The explicit invoice reference is unique and the company/currency agree; verify payer master data separately.",
+      "usd_amount_affected": "1371199.01"
+    },
+    {
+      "issue": "cash_receipts: lower-case currency codes",
+      "rows_or_amount_affected": 30,
+      "decision": "Normalize to upper case",
+      "reason_or_assumption": "Currency case is a formatting inconsistency, not a different currency.",
+      "usd_amount_affected": null
+    },
+    {
+      "issue": "customer_master: zero/negative credit limits",
+      "rows_or_amount_affected": 3,
+      "decision": "Flag; exclude from KPI math",
+      "reason_or_assumption": "Credit limits are not part of the required DSO or aging formulas; validate before account-level hold decisions.",
+      "usd_amount_affected": null
+    }
+  ],
+  "audit": [
+    {
+      "source_table": "ar_invoices",
+      "rows_in": 3450,
+      "rows_loaded": 3430,
+      "rows_rejected": 20,
+      "check": "PASS"
+    },
+    {
+      "source_table": "cash_receipts",
+      "rows_in": 2700,
+      "rows_loaded": 2688,
+      "rows_rejected": 12,
+      "check": "PASS"
+    },
+    {
+      "source_table": "customer_master",
+      "rows_in": 134,
+      "rows_loaded": 134,
+      "rows_rejected": 0,
+      "check": "PASS"
+    },
+    {
+      "source_table": "company_codes",
+      "rows_in": 10,
+      "rows_loaded": 10,
+      "rows_rejected": 0,
+      "check": "PASS"
+    },
+    {
+      "source_table": "fx_rates",
+      "rows_in": 72,
+      "rows_loaded": 72,
+      "rows_rejected": 0,
+      "check": "PASS"
+    }
+  ],
+  "metrics": {
+    "june_open_ar_usd": "24969013.07",
+    "overall_past_due_usd": "5409484.97",
+    "overall_pct_past_due": "0.22",
+    "india": {
+      "country": "IN",
+      "current_usd": "2026922.77",
+      "1_30_usd": "324977.58",
+      "31_60_usd": "14688.63",
+      "61_90_usd": "0.00",
+      "90+_usd": "10875.74",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "350541.95",
+      "total_unpaid_usd": "2377464.71",
+      "pct_past_due": "0.1474435959942285923832185455"
+    },
+    "uk": {
+      "country": "GB",
+      "current_usd": "1432408.13",
+      "1_30_usd": "440810.14",
+      "31_60_usd": "147810.41",
+      "61_90_usd": "51482.94",
+      "90+_usd": "285601.70",
+      "due_date_unavailable_usd": "0.00",
+      "past_due_usd": "925705.19",
+      "total_unpaid_usd": "2358113.31",
+      "pct_past_due": "0.3925617912919776973394420007"
+    },
+    "india_uk_past_due_usd": "1276247.14",
+    "unapplied_cash_usd": "217044.34",
+    "unresolved_cash_usd": "166884.73"
+  },
+  "counts": {
+    "invoices": 3450,
+    "invoices_loaded": 3430,
+    "invoice_duplicate_rows": 20,
+    "receipts": 2700,
+    "receipts_loaded": 2688,
+    "receipt_duplicate_rows": 12,
+    "customers": 134,
+    "companies": 10,
+    "fx_rows": 72,
+    "unapplied_receipts": 25,
+    "unresolved_refs": 6,
+    "customer_mismatches": 30,
+    "unknown_customer_invoices": 6,
+    "missing_due_raw": 40,
+    "missing_due_imputed_terms": 37,
+    "missing_due_imputed_history": 3
+  }
+}
