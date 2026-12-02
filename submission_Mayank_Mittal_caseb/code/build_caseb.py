@@ -1,8 +1,3 @@
-"""Rebuild Case B cleaned tables and AR / DSO outputs from the supplied raw CSVs.
-
-Run from the repository root with: python submission_Mayank_Mittal_caseb/code/build_caseb.py
-Uses only Python's standard library. Raw source files are never edited.
-"""
 from __future__ import annotations
 import calendar
 import csv
@@ -504,6 +499,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-
-
